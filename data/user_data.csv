@@ -1,0 +1,4 @@
+Shipment_ID,Origin,Destination,ETA,Value,Priority,Delayed,Actual_Loss
+S1,New Delhi,Kolkata,10,10000,High,,1000.0
+S2,New Delhi,Kolkata,10,10000,High,,
+S4,New Delhi,Kolkata,10,10000,High,,
